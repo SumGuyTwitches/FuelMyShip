@@ -28,7 +28,8 @@ namespace FuelMyShip
                         for (int k = 0; k < FlightGlobals.Vessels[i].parts[j].Modules.Count; k++)
                         {
 
-                            if(FlightGlobals.Vessels[i].parts[j].Modules[k].moduleName == "ModuleDockingNode")
+                            if (FlightGlobals.Vessels[i].parts[j].Modules[k].moduleName == "ModuleDockingNode"
+                                && !FlightGlobals.Vessels[i].parts[j].Modules.Contains("FuelMyShipModule"))
                             {
 
                                 for (int l = 0; l < FlightGlobals.Vessels[i].parts[j].Modules.Count; l++)
